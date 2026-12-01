@@ -1,0 +1,156 @@
+{
+  "name": "Week 12 CampusConnect Routing 2",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "ae0796d8-6631-446e-b1b5-d0aef80fc736",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "1f03f93e-8a4b-4222-854f-244d12faa26e",
+      "name": "CampusConnect Webhook",
+      "webhookId": "ae0796d8-6631-446e-b1b5-d0aef80fc736"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "06c94e85-3844-4844-a394-702c148430b8",
+              "leftValue": "={{ $json.query.supported }}",
+              "rightValue": "yes",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        224,
+        0
+      ],
+      "id": "a907d2c6-0276-4062-8e8e-a457eb3fceb3",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "d74e5e02-0d14-4cb3-9d8e-3690c68becde",
+              "name": "route",
+              "value": "AUTO_ANSWER",
+              "type": "string"
+            },
+            {
+              "id": "8357a258-7590-4c14-b3c0-a90f815dcbb0",
+              "name": "message",
+              "value": "Demo only: Follow the approved campus Wi-Fi guide.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        448,
+        -96
+      ],
+      "id": "f3003669-c2f5-4044-aeb1-12bef8715c99",
+      "name": "Auto Reply"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "8cba0d69-d440-49f4-a559-3d3c059cbbb5",
+              "name": "route",
+              "value": "HUMAN_REVIEW",
+              "type": "string"
+            },
+            {
+              "id": "0eaef2f5-6857-4d10-a0f4-69d2810f736e",
+              "name": "message",
+              "value": "I cannot verify this answer. Please contact campus IT.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        448,
+        96
+      ],
+      "id": "2342ff0c-2020-430a-b541-00ed6524636f",
+      "name": "Human Help"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "CampusConnect Webhook": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Auto Reply",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Human Help",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "2a5c25b5-1e17-4a36-8693-85fbabe6a137",
+  "meta": {
+    "instanceId": "e17c4439949949d481cd8032e553194043198849438d3a15588ca8de7c24b180"
+  },
+  "nodeGroups": [],
+  "id": "8REVknnLPfEnFJwp",
+  "tags": []
+}
