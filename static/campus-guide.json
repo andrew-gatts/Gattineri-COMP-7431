@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "id": "password-reset",
+      "title": "Password resets",
+      "keywords": [
+        "password",
+        "reset",
+        "forgot",
+        "locked",
+        "lockout",
+        "login",
+        "log in",
+        "sign in",
+        "account"
+      ],
+      "answer": "Use the campus self-service password reset page linked from the IT portal. You will verify your identity with your registered recovery method, then choose a new password. Never share your password or recovery codes with anyone \u2014 IT staff will never ask for them."
+    },
+    {
+      "id": "secure-wifi",
+      "title": "Secure campus Wi-Fi",
+      "keywords": [
+        "wifi",
+        "wi-fi",
+        "wireless",
+        "internet",
+        "network",
+        "connect",
+        "eduroam",
+        "ssid"
+      ],
+      "answer": "Connect to the secure campus network (not the guest network) and sign in with your campus account. If your device asks to trust a certificate, confirm it matches the one listed in the IT portal. Avoid entering your campus password on networks you don't recognize."
+    },
+    {
+      "id": "service-desk",
+      "title": "IT Service Desk",
+      "keywords": [
+        "service desk",
+        "help desk",
+        "helpdesk",
+        "ticket",
+        "support",
+        "contact",
+        "human",
+        "staff",
+        "hours"
+      ],
+      "answer": "The IT Service Desk handles anything this guide can't. Open a ticket through the campus IT portal or visit the Service Desk in person. Describe the problem, but do not include passwords, recovery codes, or student records."
+    }
+  ],
+  "referral": "I can't support an answer to that from the approved guide. Please contact the IT Service Desk so a human can help."
+}

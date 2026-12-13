@@ -1,0 +1,21 @@
+:root { --background: oklch(0.13 0.005 150); --surface: oklch(0.18 0.012 150); --foreground: oklch(0.96 0.01 150); --muted: oklch(0.78 0.03 150); --primary: oklch(0.8 0.2 148); --border: oklch(0.32 0.04 150); --notice: oklch(0.24 0.06 150); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--foreground); font: 17px/1.6 system-ui,sans-serif; }
+main { max-width: 800px; margin: auto; padding: 48px 24px; }
+h1,h2 { font-family: Georgia,serif; line-height: 1.15; letter-spacing: 0; overflow-wrap: anywhere; }
+h1 { font-size: 48px; margin: 12px 0 40px; } h2 { font-size: 28px; margin: 0 0 24px; }
+.eyebrow { color: var(--primary); font-weight: 700; }
+section { margin-bottom: 32px; padding: 28px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+label { display: block; font-weight: 600; margin-bottom: 8px; }
+textarea { width: 100%; resize: vertical; min-height: 120px; padding: 14px; background: var(--background); color: var(--foreground); border: 1px solid var(--muted); border-radius: 6px; font: inherit; }
+textarea::placeholder { color: var(--muted); } .muted { color: var(--muted); font-size: 15px; }
+button { padding: 12px 20px; font: inherit; font-weight: 700; cursor: pointer; border: 1px solid var(--primary); border-radius: 6px; background: var(--primary); color: var(--background); }
+button.secondary { background: var(--background); color: var(--foreground); border-color: var(--border); }
+nav { display: flex; flex-wrap: wrap; gap: 12px; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+#answer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); }
+.video { aspect-ratio: 16/9; } iframe { height: 100%; width: 100%; border: 0; }
+summary { cursor: pointer; font-weight: 700; } details { border-top: 1px solid var(--border); padding-top: 16px; }
+.fallback { padding: 20px; border: 1px solid var(--border); border-radius: 6px; background: var(--notice); }
+.skip { position: absolute; top: -100px; left: 16px; background: var(--primary); color: var(--background); padding: 12px; } .skip:focus { top: 8px; }
+@media(max-width: 600px) { main { padding: 32px 16px; } section { padding: 20px; } h1 { font-size: 36px; } }

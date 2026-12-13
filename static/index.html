@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusConnect Multimodal Help</title><meta name="description" content="CampusConnect campus IT help by text, voice, or orientation video.">
+<meta property="og:title" content="CampusConnect Multimodal Help"><meta property="og:description" content="Campus IT help by text, voice, or video; unsupported questions go to a human."><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body><a class="skip" href="#question">Skip to text help</a><main>
+<header><p class="eyebrow">Campus IT help</p><h1>CampusConnect Multimodal Help</h1></header>
+<section id="text-help" aria-labelledby="text-title"><h2 id="text-title">Ask by text</h2>
+<form id="question-form"><label for="question">Your campus IT question</label><textarea id="question" rows="4" required maxlength="2000" placeholder="Ask about password resets, secure campus Wi-Fi, or the IT Service Desk."></textarea><p class="muted">Do not share passwords, recovery codes, student records, or private information.</p><button type="submit">Ask question</button></form>
+<div id="answer" role="status" aria-live="polite" hidden></div></section>
+<section aria-labelledby="voice-title"><h2 id="voice-title">Ask by voice</h2><elevenlabs-convai agent-id="agent_1801m5x5wdmwfq5tdn725yev42pv"></elevenlabs-convai></section>
+<section aria-labelledby="video-title"><h2 id="video-title">Watch the orientation</h2><div class="video" id="video"></div>
+<p>AI-generated presenter — not a live staff member.</p><details id="transcript"><summary>Video transcript</summary><p>0:00 Hello. I am an AI-generated CampusConnect presenter, not a live staff member. You can use CampusConnect for approved campus IT help. Ask about password resets, secure campus Wi-Fi, or the IT Service Desk. Please do not share passwords, recovery codes, student records, or other private information. If the chatbot cannot support an answer from its approved guide, it will direct you to a human. This video is a prerecorded introduction. You can read the same script in our GitHub project.</p></details></section>
+<nav aria-label="Alternative formats"><button type="button" id="use-text">Use text instead</button><button type="button" id="read-transcript" class="secondary">Read video transcript</button></nav>
+<p class="fallback">If voice or video is unavailable, type your question. Unsupported questions are referred to a human.</p>
+</main></body></html>
