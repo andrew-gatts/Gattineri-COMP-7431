@@ -35,7 +35,7 @@ Focused retest result: Reloaded the page; the new video plays in the correct hor
 
 Release decision: GO
 Decision reason: All six MVP checks passed, and no blocker or severe defect remains. The highest finding (video orientation, MINOR) was repaired and retested.
-GitHub Actions run: Pending - workflow added in Step 6
+GitHub Actions run: https://github.com/andrew-gatts/Gattineri-COMP-7431/actions/runs/49051258117 (green: compile check, release evidence, secret hygiene, and GO decision all passed)
 Release tag if GO: v0.9.0-rc1
 
 ## 5. Engineering and AI Use Log
